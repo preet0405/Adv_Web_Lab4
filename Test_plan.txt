@@ -11,3 +11,35 @@ Team Members:
 Instructor: Nawaz Chowdhury
 
 Course: Adv Web Applications (CSD230)
+
+1. Establish and Identify the Components
+
+The application has several components that must be tested both individually and in integration:
+•	Frontend (React + Bootstrap):
+o	Login/Signup pages
+o	Search and Filter functionality
+o	Doctor profile display (cards with specialization, availability, ratings)
+o	Appointment booking interface
+o	Ratings/Reviews forms
+o	Responsive UI across devices
+
+•	Backend (Spring Boot APIs):
+o	User Authentication (patients, doctors, admin)
+o	Doctor Management (CRUD for profiles and availability)
+o	Appointment Booking (time slots, conflict prevention, confirmation)
+o	Ratings and Reviews (submission, moderation, retrieval)
+o	Admin Console (review moderation, account management)
+
+•	Database (MySQL):
+o	Doctor table (specialization, experience, availability)
+o	User table (patients, doctors, admin)
+o	Appointment table (date, time, status)
+o	Reviews table (rating, feedback, author, target)
+
+•	Integrated Combination (Full Application):
+o	End-to-end doctor search, profile viewing, and booking
+o	User authentication with role-based access
+o	Submitting and moderating reviews
+o	Responsive design and mobile usability
+
+
