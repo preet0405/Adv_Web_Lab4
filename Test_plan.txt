@@ -53,5 +53,26 @@ Responsible for testing scheduling, persistence, and database-related logic such
 •	Piyush Piyush (22050267):
 Responsible for reviews module, admin console testing, debugging across modules, and preparing the overall test plan documentation.
 
+3. Document the Test Plan
+•	List of Tests to Develop:
+o	User Authentication tests (valid/invalid login, signup, role-based access)
+o	Doctor search and filter tests (by specialization, availability, location)
+o	Doctor profile display tests (ratings, experience, availability shown correctly)
+o	Appointment booking tests (booking valid slots, preventing double-booking, canceling appointments)
+o	Ratings and Reviews tests (submitting reviews, editing, deleting, admin moderation)
+o	UI responsiveness tests (mobile, tablet, desktop)
+
+•	Timeframe for Developing Tests:
+o	Weeks 4–6: Backend API and database testing
+o	Weeks 7–9: Frontend functionality and UI tests
+o	Week 10: Integration and system testing
+o	Week 11: Final regression testing and bug fixes
+
+•	Handling Failed or Inconclusive Results:
+o	Failed tests will be logged, assigned to the responsible team member, and fixed before moving to the next phase.
+o	Inconclusive results will be re-executed after verifying environment setup, test data, and dependencies.
+o	Any unresolved critical issues will delay release until fixed; minor issues will be documented and resolved in subsequent iterations.
+9
+
 
 
