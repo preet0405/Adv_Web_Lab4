@@ -42,4 +42,16 @@ o	User authentication with role-based access
 o	Submitting and moderating reviews
 o	Responsive design and mobile usability
 
+2. Roles and Responsibilities
+Each team member has assigned testing responsibilities:
+•	Sakshi Sakshi (23099047):
+Responsible for testing frontend components, search and filter functionality, and ensuring responsive design across devices.
+•	Preet Patel (23094176):
+Responsible for backend testing of APIs, authentication logic, and overall Spring Boot architecture validation.
+•	Ved Patel (23094884):
+Responsible for testing scheduling, persistence, and database-related logic such as appointment booking and availability conflicts.
+•	Piyush Piyush (22050267):
+Responsible for reviews module, admin console testing, debugging across modules, and preparing the overall test plan documentation.
+
+
 
